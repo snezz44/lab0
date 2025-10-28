@@ -1,0 +1,566 @@
+
+Najlepsze parametry SA
+t=3k
+a=0.99
+Najlepsze parametry GA
+GAparams.Tour = 5;
+GAparams.Pm = 0.015;
+GAparams.Px = 0.70;
+
+DANE DO TABELI GŁÓWNEJ:
+GA:
+n32
+[GA] best=810.574  mean=857.970  worst=1249.858  std=94.261
+[GA] best=834.407  mean=897.037  worst=1211.657  std=98.840
+[GA] best=804.065  mean=838.493  worst=1120.930  std=63.998
+[GA] best=811.300  mean=866.298  worst=1245.768  std=98.956
+[GA] best=833.203  mean=899.838  worst=1260.850  std=113.750
+[GA] best=811.069  mean=867.059  worst=1198.250  std=98.729
+[GA] best=803.311  mean=846.297  worst=1221.094  std=92.653
+[GA] best=829.411  mean=866.585  worst=1123.841  std=72.681
+[GA] best=804.065  mean=843.488  worst=1156.273  std=71.715
+[GA] best=803.311  mean=861.961  worst=1146.963  std=98.550
+n37
+[GA] best=976.126  mean=1043.390  worst=1500.840  std=119.419
+[GA] best=987.937  mean=1059.505  worst=1468.295  std=110.066
+[GA] best=999.620  mean=1062.151  worst=1385.483  std=94.865
+[GA] best=996.289  mean=1058.965  worst=1558.396  std=112.359
+[GA] best=969.637  mean=1025.411  worst=1316.120  std=78.692
+[GA] best=981.669  mean=1051.106  worst=1487.897  std=127.008
+[GA] best=1002.600  mean=1059.659  worst=1559.165  std=108.745
+[GA] best=1024.768  mean=1086.995  worst=1352.816  std=100.795
+[GA] best=987.804  mean=1067.711  worst=1567.178  std=137.592
+[GA] best=969.637  mean=1024.038  worst=1451.333  std=92.286
+n39
+[GA] best=839.585  mean=879.731  worst=1127.312  std=65.145
+[GA] best=883.093  mean=931.383  worst=1289.413  std=77.441
+[GA] best=894.515  mean=951.921  worst=1288.881  std=77.955
+[GA] best=868.356  mean=935.762  worst=1350.997  std=100.573
+[GA] best=865.395  mean=916.636  worst=1300.007  std=84.114
+[GA] best=896.271  mean=942.245  worst=1238.591  std=73.005
+[GA] best=876.848  mean=934.344  worst=1202.068  std=74.696
+[GA] best=873.090  mean=917.960  worst=1226.212  std=74.641
+[GA] best=834.153  mean=879.365  worst=1168.085  std=75.413
+[GA] best=887.654  mean=947.943  worst=1321.544  std=100.646
+n45
+[GA] best=985.433  mean=1154.565  worst=1627.351  std=202.551
+[GA] best=1026.054  mean=1185.375  worst=1804.487  std=231.087
+[GA] best=1019.386  mean=1171.549  worst=1774.018  std=213.415
+[GA] best=1096.276  mean=1260.056  worst=1758.255  std=215.076
+[GA] best=1065.747  mean=1222.332  worst=1886.610  std=220.288
+[GA] best=1052.278  mean=1189.203  worst=1792.961  std=208.815
+[GA] best=989.575  mean=1138.246  worst=1761.167  std=208.588
+[GA] best=1099.687  mean=1235.184  worst=1724.418  std=191.414
+[GA] best=1040.599  mean=1166.848  worst=1624.812  std=178.190
+[GA] best=1010.576  mean=1119.714  worst=1631.737  std=169.982
+n48
+[GA] best=1154.231  mean=1211.908  worst=1648.496  std=92.362
+[GA] best=1128.027  mean=1200.334  worst=1536.897  std=108.108
+[GA] best=1219.785  mean=1278.173  worst=1641.142  std=82.992
+[GA] best=1180.843  mean=1264.535  worst=1709.616  std=122.943
+[GA] best=1162.168  mean=1239.147  worst=1587.034  std=125.455
+[GA] best=1217.899  mean=1312.479  worst=1627.103  std=115.107
+[GA] best=1139.148  mean=1244.528  worst=1677.742  std=149.148
+[GA] best=1098.351  mean=1159.678  worst=1535.244  std=104.226
+[GA] best=1201.358  mean=1290.568  worst=1690.938  std=122.337
+n54
+[GA] best=1275.753  mean=1386.347  worst=1767.343  std=143.508
+[GA] best=1250.555  mean=1344.970  worst=1859.713  std=126.025
+[GA] best=1242.510  mean=1362.403  worst=1779.464  std=147.958
+[GA] best=1241.478  mean=1321.821  worst=1767.097  std=113.369
+[GA] best=1283.244  mean=1393.997  worst=2035.486  std=161.495
+[GA] best=1241.529  mean=1349.259  worst=1729.831  std=120.103
+[GA] best=1236.901  mean=1333.853  worst=1731.095  std=121.444
+[GA] best=1299.043  mean=1394.389  worst=1655.755  std=112.774
+[GA] best=1322.419  mean=1420.946  worst=1789.250  std=109.383
+[GA] best=1213.389  mean=1282.468  worst=1676.615  std=109.187
+n60
+[GA] best=1506.338  mean=1640.026  worst=2055.669  std=156.124
+[GA] best=1534.484  mean=1713.376  worst=2095.649  std=188.915
+[GA] best=1526.199  mean=1668.631  worst=2027.099  std=148.622
+[GA] best=1492.276  mean=1627.373  worst=1980.068  std=139.137
+[GA] best=1407.308  mean=1520.941  worst=2120.043  std=159.863
+[GA] best=1519.179  mean=1672.358  worst=2049.771  std=159.868
+[GA] best=1551.435  mean=1657.675  worst=1928.732  std=116.736
+[GA] best=1511.212  mean=1658.456  worst=2087.995  std=156.085
+[GA] best=1571.622  mean=1750.011  worst=2135.850  std=199.434
+[GA] best=1475.377  mean=1607.887  worst=2129.175  std=154.827
+SA:
+n32
+[SA] best=895.201311  mean=916.490459  worst=1629.417326  std=30.249952
+[SA] best=828.426101  mean=833.404997  worst=1558.950303  std=36.838869
+[SA] best=832.892032  mean=845.378838  worst=1625.276303  std=42.515009
+[SA] best=829.411351  mean=833.105183  worst=1623.795791  std=34.594165
+[SA] best=826.988957  mean=842.906445  worst=1681.683653  std=45.094495
+[SA] best=832.959250  mean=836.251594  worst=1610.143734  std=32.926684
+[SA] best=880.320939  mean=883.531951  worst=1580.556366  std=30.849193
+[SA] best=803.311067  mean=806.999716  worst=1586.486422  std=34.231225
+[SA] best=835.013133  mean=859.083643  worst=1606.390743  std=33.101534
+[SA] best=803.311067  mean=810.672176  worst=1646.216417  std=36.118002
+n37
+[SA] best=969.339715  mean=975.995332  worst=1800.906207  std=42.045752
+[SA] best=954.816120  mean=969.913172  worst=1903.224626  std=40.542988
+[SA] best=957.836217  mean=966.632275  worst=1776.888515  std=38.907262
+[SA] best=1025.251758  mean=1033.396385  worst=1799.693704  std=31.115631
+[SA] best=978.230230  mean=987.762880  worst=1796.899464  std=40.340294
+[SA] best=957.858225  mean=987.855948  worst=1761.778322  std=41.862139
+[SA] best=976.317961  mean=982.693437  worst=1762.915876  std=37.015784
+[SA] best=974.727612  mean=978.941418  worst=1829.048642  std=34.682726
+[SA] best=1001.044291  mean=1003.725399  worst=1785.054297  std=30.962036
+[SA] best=993.366559  mean=998.405699  worst=1814.406924  std=35.247128
+n39
+[SA] best=886.970481  mean=890.326168  worst=1632.267948  std=29.806834
+[SA] best=892.638632  mean=903.415803  worst=1643.528547  std=33.521708
+[SA] best=834.485967  mean=844.956953  worst=1603.403161  std=40.414202
+[SA] best=846.544721  mean=860.107047  worst=1647.342322  std=39.070955
+[SA] best=870.652766  mean=875.422085  worst=1601.835808  std=32.794056
+[SA] best=885.426223  mean=902.565906  worst=1610.184850  std=34.024118
+[SA] best=870.843439  mean=911.318219  worst=1650.910527  std=35.793718
+[SA] best=835.654373  mean=849.607373  worst=1610.422093  std=37.334665
+[SA] best=889.278131  mean=910.609729  worst=1694.236151  std=34.740130
+[SA] best=885.481300  mean=889.874998  worst=1612.101645  std=33.519309
+n45
+[SA] best=1058.899565  mean=1078.348123  worst=2157.296783  std=58.995167
+[SA] best=1058.936070  mean=1083.395538  worst=2185.601609  std=62.383780
+[SA] best=1022.105741  mean=1038.081346  worst=2303.636794  std=72.653705
+[SA] best=969.939323  mean=1005.551185  worst=2263.031205  std=69.371830
+[SA] best=1034.300735  mean=1063.948560  worst=2232.582084  std=75.438044
+[SA] best=1034.791876  mean=1045.204741  worst=2164.443145  std=57.397261
+[SA] best=1050.318526  mean=1083.111453  worst=2224.174132  std=67.329577
+[SA] best=951.767801  mean=969.856648  worst=2346.678088  std=69.778420
+[SA] best=1041.034622  mean=1056.466886  worst=2133.602894  std=55.249099
+[SA] best=1066.115387  mean=1084.565068  worst=2316.008362  std=53.493179
+n48
+[SA] best=1105.861105  mean=1167.857412  worst=2093.731093  std=69.434790
+[SA] best=1129.765193  mean=1168.074809  worst=2071.055303  std=60.176657
+[SA] best=1176.414595  mean=1209.023625  worst=2086.310550  std=61.155825
+[SA] best=1167.024594  mean=1188.783709  worst=2049.875850  std=51.623495 
+[SA] best=1171.834326  mean=1191.099444  worst=2179.143000  std=55.485666
+[SA] best=1185.267634  mean=1201.873940  worst=2059.185555  std=46.097922
+[SA] best=1129.558189  mean=1153.069934  worst=2114.107710  std=52.918161 
+[SA] best=1163.801579  mean=1176.742060  worst=2047.050386  std=60.793032
+[SA] best=1119.974813  mean=1185.736530  worst=2095.848544  std=79.018398      
+[SA] best=1112.320301  mean=1144.339075  worst=2092.038548  std=83.512544
+n54
+[SA] best=1236.636098  mean=1253.406239  worst=2224.166896  std=61.279600
+[SA] best=1249.580576  mean=1261.949450  worst=2312.881683  std=51.720223
+[SA] best=1249.383236  mean=1261.543641  worst=2315.194369  std=60.074850
+[SA] best=1223.165667  mean=1237.361355  worst=2314.442018  std=67.466404
+[SA] best=1286.743231  mean=1313.525080  worst=2384.795266  std=53.643134
+[SA] best=1257.807906  mean=1275.081283  worst=2217.981365  std=53.169188
+[SA] best=1268.005236  mean=1283.735470  worst=2262.752457  std=56.124179
+[SA] best=1229.343043  mean=1251.011794  worst=2229.699833  std=63.023169
+[SA] best=1280.140469  mean=1291.377778  worst=2274.924205  std=50.753733
+[SA] best=1294.098673  mean=1308.706916  worst=2340.590852  std=52.636578
+n60
+[SA] best=1477.513450  mean=1520.895279  worst=2724.224512  std=66.873469
+[SA] best=1442.713899  mean=1488.805118  worst=2598.575574  std=84.350639
+[SA] best=1420.145832  mean=1467.491963  worst=2658.635602  std=84.484323
+[SA] best=1385.125645  mean=1418.757203  worst=2666.558878  std=86.726718
+[SA] best=1490.129307  mean=1514.689650  worst=2703.895103  std=67.993057
+[SA] best=1443.457552  mean=1458.620954  worst=2611.028271  std=70.979041
+[SA] best=1409.017467  mean=1454.491498  worst=2707.752564  std=95.335448
+[SA] best=1466.947204  mean=1492.326870  worst=2548.246476  std=76.942523
+[SA] best=1493.685903  mean=1520.459197  worst=2629.054091  std=71.102386
+[SA] best=1473.299933  mean=1503.173645  worst=2624.341367  std=82.939695
+random:
+n32
+[RANDOM] best=1464.151794  mean=2117.475705  worst=2697.675601  std=139.901748
+n37
+[RANDOM] best=1598.148173  mean=2196.445205  worst=2918.716425  std=143.745147
+n39
+[RANDOM] best=1547.324590  mean=2161.530997  worst=2867.070263  std=135.581007
+n45
+[RANDOM] best=2130.308155  mean=2895.595836  worst=3667.536286  std=173.905265
+n48
+[RANDOM] best=2172.701121  mean=2929.100102  worst=3624.649111  std=169.929743
+n54
+[RANDOM] best=2410.852108  mean=3252.952340  worst=4071.602532  std=178.695511 
+n60
+[RANDOM] best=2883.801713  mean=3652.062515  worst=4593.069196  std=176.982426
+greedy:
+n32
+[GREEDY] best=1030.658298  mean=1150.837042  worst=1250.324943  std=60.645650
+n37
+[GREEDY] best=1177.907259  mean=1325.093770  worst=1467.049084  std=58.152090
+n39
+[GREEDY] best=998.946088  mean=1135.905693  worst=1262.784851  std=59.234901
+n45
+[GREEDY] best=1130.018624  mean=1322.972808  worst=1588.034270  std=105.372916
+n48
+[GREEDY] best=1380.795394  mean=1473.783876  worst=1695.905643  std=71.997466
+n54
+[GREEDY] best=1360.482214  mean=1524.484345  worst=1621.815511  std=62.133975 
+n60
+[GREEDY] best=1686.515114  mean=1852.752771  worst=1972.166601  std=68.185985
+
+
+parametry GA porówanie------------------------------------------------------
+t=5
+pm=0,015
+px=0,7
+---------------------
+pm0,005
+[GA] best=1458.152  mean=1516.390  worst=2009.124  std=134.785
+[GA] best=1514.281  mean=1586.600  worst=2042.247  std=143.023
+[GA] best=1543.661  mean=1607.414  worst=2015.279  std=126.367
+[GA] best=1521.714  mean=1586.910  worst=1971.027  std=108.505
+[GA] best=1497.607  mean=1537.650  worst=1909.541  std=89.061
+[GA] best=1558.434  mean=1608.441  worst=1950.840  std=96.602
+[GA] best=1524.456  mean=1592.949  worst=2116.251  std=138.180
+[GA] best=1537.608  mean=1583.393  worst=1917.732  std=94.249
+[GA] best=1553.102  mean=1580.475  worst=1897.860  std=71.874
+[GA] best=1485.811  mean=1534.779  worst=2075.681  std=123.128
+
+pm0,01
+[GA] best=1396.882  mean=1476.211  worst=1967.299  std=129.499
+[GA] best=1524.217  mean=1637.404  worst=2370.289  std=185.612
+[GA] best=1503.621  mean=1650.052  worst=2110.361  std=174.002
+[GA] best=1528.659  mean=1613.697  worst=2000.494  std=124.818
+[GA] best=1486.325  mean=1613.482  worst=1959.563  std=168.798
+[GA] best=1509.757  mean=1598.941  worst=2035.805  std=140.913
+[GA] best=1499.021  mean=1624.538  worst=2073.541  std=164.499
+[GA] best=1577.482  mean=1663.310  worst=2096.754  std=124.498
+[GA] best=1538.892  mean=1640.792  worst=2011.972  std=154.263
+[GA] best=1509.505  mean=1610.992  worst=2020.134  std=150.506
+
+pm0,015
+[GA] best=1477.581  mean=1624.417  worst=2024.727  std=173.572
+[GA] best=1527.100  mean=1697.850  worst=2135.380  std=180.847
+[GA] best=1446.453  mean=1568.847  worst=1887.825  std=122.794
+[GA] best=1421.690  mean=1549.859  worst=1990.549  std=163.499
+[GA] best=1490.813  mean=1649.651  worst=2100.611  std=190.463
+[GA] best=1538.006  mean=1722.954  worst=2096.963  std=180.341
+[GA] best=1457.069  mean=1586.589  worst=1936.558  std=144.991
+[GA] best=1476.068  mean=1631.473  worst=2054.693  std=167.543
+[GA] best=1524.277  mean=1666.444  worst=2052.183  std=151.629
+[GA] best=1496.575  mean=1666.220  worst=2140.421  std=187.187
+
+pm0,02
+[GA] best=1521.977  mean=1715.594  worst=2134.158  std=166.848
+[GA] best=1496.265  mean=1715.801  worst=2093.602  std=183.541
+[GA] best=1465.302  mean=1640.677  worst=2101.297  std=165.604
+[GA] best=1464.505  mean=1671.644  worst=2096.525  std=190.643
+[GA] best=1552.216  mean=1726.859  worst=2055.549  std=162.44
+[GA] best=1458.771  mean=1669.539  worst=2055.414  std=173.870
+[GA] best=1433.833  mean=1624.291  worst=2006.673  std=168.613
+[GA] best=1489.814  mean=1664.554  worst=2158.717  std=174.058
+[GA] best=1499.325  mean=1719.767  worst=2180.272  std=175.310
+[GA] best=1554.952  mean=1793.980  worst=2116.738  std=185.194
+
+pm0,025
+[GA] best=1536.848  mean=1895.396  worst=2174.751  std=99.582
+[GA] best=1502.905  mean=1808.707  worst=2147.522  std=164.273
+[GA] best=1458.186  mean=1698.185  worst=2133.760  std=145.598
+[GA] best=1484.793  mean=1795.370  worst=2101.387  std=144.739
+[GA] best=1521.803  mean=1826.778  worst=2220.208  std=162.033
+[GA] best=1530.800  mean=1900.489  worst=2179.567  std=136.554
+[GA] best=1459.507  mean=1778.991  worst=2153.624  std=191.676
+[GA] best=1514.491  mean=1788.753  worst=2140.795  std=172.184
+[GA] best=1544.643  mean=1973.527  worst=2276.405  std=133.011
+[GA] best=1484.719  mean=1724.549  worst=2092.038  std=151.321
+
+t1
+[GA] best=1758.171  mean=2247.611  worst=2459.744  std=86.749
+[GA] best=1733.145  mean=2246.186  worst=2402.734  std=87.492
+[GA] best=1756.211  mean=2218.670  worst=2492.941  std=103.111
+[GA] best=1774.734  mean=2230.345  worst=2478.252  std=100.415
+[GA] best=1757.986  mean=2233.931  worst=2410.213  std=101.834
+[GA] best=1815.849  mean=2237.033  worst=2538.220  std=93.968
+[GA] best=1731.470  mean=2225.538  worst=2412.955  std=94.195
+[GA] best=1696.955  mean=2229.643  worst=2585.877  std=102.121
+[GA] best=1743.885  mean=2214.736  worst=2452.024  std=92.267
+[GA] best=1751.792  mean=2239.096  worst=2422.064  std=96.662
+
+t2
+[GA] best=1613.973  mean=2075.793  worst=2476.188  std=108.878
+[GA] best=1587.437  mean=2002.133  worst=2282.587  std=104.247
+[GA] best=1619.076  mean=2002.120  worst=2211.876  std=101.776
+[GA] best=1640.998  mean=2069.915  worst=2340.084  std=108.053
+[GA] best=1619.238  mean=2075.291  worst=2328.627  std=97.710
+[GA] best=1655.293  mean=2079.359  worst=2368.077  std=104.556
+[GA] best=1656.945  mean=2077.986  worst=2400.379  std=101.452
+[GA] best=1576.225  mean=1923.453  worst=2302.455  std=105.743
+[GA] best=1599.733  mean=2101.985  worst=2405.501  std=125.163
+[GA] best=1671.399  mean=2078.060  worst=2340.627  std=101.537
+
+t5
+[GA] best=1548.083  mean=1720.287  worst=2027.491  std=165.281
+[GA] best=1506.334  mean=1637.295  worst=2060.766  std=157.445
+[GA] best=1530.921  mean=1672.135  worst=2089.631  std=165.811
+[GA] best=1481.180  mean=1609.107  worst=2007.162  std=151.321
+[GA] best=1484.084  mean=1615.701  worst=1982.127  std=154.621
+[GA] best=1491.296  mean=1589.722  worst=2027.983  std=109.452
+[GA] best=1497.126  mean=1642.433  worst=2066.834  std=156.488
+[GA] best=1538.042  mean=1629.732  worst=1941.096  std=105.381
+[GA] best=1437.351  mean=1571.162  worst=1894.837  std=152.577
+[GA] best=1489.898  mean=1638.798  worst=1994.232  std=160.721
+
+t10
+[GA] best=1444.777  mean=1612.269  worst=2199.587  std=203.896
+[GA] best=1444.405  mean=1574.257  worst=2046.222  std=153.916
+[GA] best=1560.752  mean=1680.882  worst=2137.557  std=142.895
+[GA] best=1467.340  mean=1593.994  worst=2115.003  std=156.095
+[GA] best=1527.282  mean=1653.150  worst=2111.657  std=138.672
+[GA] best=1444.891  mean=1604.946  worst=2042.191  std=176.334
+[GA] best=1434.438  mean=1569.755  worst=1899.907  std=157.687
+[GA] best=1528.477  mean=1671.715  worst=2057.644  std=171.635
+[GA] best=1559.779  mean=1680.316  worst=2178.766  std=154.816
+[GA] best=1423.057  mean=1524.262  worst=1799.514  std=111.641
+
+tpopsize
+[GA] best=1529.257  mean=1647.421  worst=2109.712  std=147.710
+[GA] best=1557.004  mean=1721.079  worst=2180.697  std=201.127
+[GA] best=1510.721  mean=1618.793  worst=2046.566  std=135.901
+[GA] best=1547.599  mean=1667.445  worst=1989.257  std=144.509
+[GA] best=1479.810  mean=1600.601  worst=1999.190  std=137.196
+[GA] best=1561.076  mean=1688.182  worst=2121.074  std=165.248
+[GA] best=1471.120  mean=1652.016  worst=2173.678  std=213.976
+[GA] best=1513.521  mean=1627.824  worst=2052.005  std=112.716
+[GA] best=1576.169  mean=1729.109  worst=2138.263  std=170.116
+[GA] best=1494.231  mean=1647.616  worst=2048.432  std=166.982
+
+px0,15
+[GA] best=1505.861  mean=1642.945  worst=2094.570  std=162.561
+[GA] best=1501.503  mean=1697.631  worst=2160.171  std=197.921
+[GA] best=1454.565  mean=1610.536  worst=2029.153  std=170.432
+[GA] best=1520.463  mean=1634.279  worst=2106.105  std=149.381
+[GA] best=1516.240  mean=1606.590  worst=1986.824  std=108.191
+[GA] best=1581.064  mean=1750.127  worst=2083.896  std=175.534
+[GA] best=1515.080  mean=1684.177  worst=2163.440  std=188.169
+[GA] best=1523.221  mean=1667.736  worst=2102.211  std=168.048
+[GA] best=1508.007  mean=1695.051  worst=2122.869  std=197.800
+[GA] best=1477.299  mean=1618.729  worst=2159.096  std=165.901
+
+px0,30
+[GA] best=1494.329  mean=1666.057  worst=2120.443  std=194.828
+[GA] best=1511.413  mean=1670.417  worst=2093.681  std=163.640
+[GA] best=1478.173  mean=1608.954  worst=2067.167  std=147.079
+[GA] best=1555.076  mean=1696.309  worst=2057.568  std=149.557
+[GA] best=1481.309  mean=1632.835  worst=2106.259  std=176.148
+[GA] best=1452.800  mean=1593.868  worst=2088.629  std=161.684
+[GA] best=1512.403  mean=1660.199  worst=2102.407  std=156.183
+[GA] best=1486.082  mean=1626.393  worst=2089.217  std=166.787
+[GA] best=1482.224  mean=1629.806  worst=2084.208  std=179.075
+[GA] best=1509.052  mean=1666.194  worst=2062.633  std=169.329
+
+px0,55
+[GA] best=1587.637  mean=1729.501  worst=2071.412  std=144.947
+[GA] best=1452.444  mean=1636.675  worst=2152.843  std=187.119
+[GA] best=1525.693  mean=1629.656  worst=2054.088  std=131.918
+[GA] best=1483.728  mean=1623.027  worst=2089.783  std=153.387
+[GA] best=1515.033  mean=1728.599  worst=2190.095  std=212.955
+[GA] best=1549.393  mean=1746.729  worst=2151.204  std=199.353
+[GA] best=1480.903  mean=1616.955  worst=2171.217  std=170.416
+[GA] best=1455.210  mean=1580.016  worst=2026.481  std=145.113
+[GA] best=1516.961  mean=1653.566  worst=1952.120  std=139.894
+[GA] best=1481.028  mean=1617.040  worst=1991.287  std=144.832
+
+px0,70
+[GA] best=1469.301  mean=1678.103  worst=2065.469  std=188.075
+[GA] best=1508.865  mean=1633.600  worst=2107.620  std=145.897
+[GA] best=1502.093  mean=1607.143  worst=2013.129  std=127.542
+[GA] best=1492.154  mean=1657.739  worst=2049.759  std=162.821
+[GA] best=1492.304  mean=1604.880  worst=2095.393  std=139.258
+[GA] best=1548.513  mean=1690.663  worst=2070.044  std=170.204
+[GA] best=1596.108  mean=1728.286  worst=2094.436  std=133.111
+[GA] best=1504.333  mean=1650.152  worst=2131.035  std=157.681
+[GA] best=1477.393  mean=1634.266  worst=2037.602  std=178.545
+[GA] best=1502.785  mean=1610.127  worst=2004.111  std=122.313
+
+px0,90
+[GA] best=1423.230  mean=1549.573  worst=2071.279  std=147.741
+[GA] best=1555.953  mean=1664.865  worst=1997.832  std=125.867
+[GA] best=1422.586  mean=1601.508  worst=2186.041  std=197.873
+[GA] best=1466.958  mean=1610.495  worst=2044.603  std=170.458
+[GA] best=1500.756  mean=1575.436  worst=1974.389  std=106.772
+[GA] best=1511.553  mean=1640.747  worst=1957.790  std=128.937
+[GA] best=1479.227  mean=1592.718  worst=1976.300  std=129.489
+[GA] best=1535.860  mean=1652.162  worst=1994.916  std=133.859
+[GA] best=1427.419  mean=1549.268  worst=2064.334  std=142.872
+[GA] best=1446.425  mean=1598.889  worst=2024.041  std=173.008
+
+SWAP
+[GA] best=1546.846  mean=1693.221  worst=2153.383  std=162.634
+[GA] best=1497.113  mean=1637.769  worst=2028.513  std=152.198
+[GA] best=1515.540  mean=1647.770  worst=2092.862  std=175.345
+[GA] best=1513.379  mean=1610.788  worst=1981.439  std=111.434
+[GA] best=1555.991  mean=1734.498  worst=2148.532  std=198.206
+[GA] best=1505.379  mean=1649.828  worst=2007.998  std=149.624
+[GA] best=1458.955  mean=1599.626  worst=2018.480  std=152.943
+[GA] best=1469.211  mean=1605.056  worst=2081.717  std=162.007
+[GA] best=1497.355  mean=1598.199  worst=1949.317  std=123.292
+[GA] best=1468.912  mean=1639.697  worst=2079.108  std=187.695
+
+INWERSJApx30
+[GA] best=1430.385  mean=1505.675  worst=1943.743  std=147.461
+[GA] best=1461.750  mean=1504.797  worst=1852.120  std=85.661
+[GA] best=1484.828  mean=1545.511  worst=1910.183  std=109.792
+[GA] best=1456.247  mean=1494.753  worst=1981.117  std=90.550
+[GA] best=1493.337  mean=1539.623  worst=1839.582  std=88.663
+[GA] best=1561.629  mean=1605.715  worst=1909.474  std=82.899
+[GA] best=1478.247  mean=1522.454  worst=1891.759  std=99.028
+[GA] best=1405.842  mean=1473.206  worst=1907.609  std=110.774
+[GA] best=1499.865  mean=1546.057  worst=1952.131  std=101.099
+[GA] best=1536.815  mean=1582.090  worst=1998.311  std=92.212
+
+gen100
+[GA] best=1493.517  mean=1648.824  worst=2146.768  std=140.501
+[GA] best=1617.961  mean=1783.492  worst=2173.444  std=175.160
+[GA] best=1580.609  mean=1696.218  worst=2078.367  std=130.689
+[GA] best=1553.551  mean=1664.732  worst=2064.032  std=119.093
+[GA] best=1570.764  mean=1657.055  worst=1951.408  std=96.707
+[GA] best=1549.718  mean=1698.718  worst=2069.143  std=143.014
+[GA] best=1587.885  mean=1746.653  worst=2004.467  std=136.813
+[GA] best=1585.867  mean=1669.496  worst=2023.004  std=107.836
+[GA] best=1560.408  mean=1715.642  worst=1991.571  std=130.316
+[GA] best=1591.266  mean=1727.866  worst=2059.898  std=138.355
+
+gen300
+[GA] best=1512.274  mean=1663.332  worst=2122.985  std=148.310
+[GA] best=1549.517  mean=1719.086  worst=2059.891  std=170.104
+[GA] best=1489.139  mean=1673.361  worst=2170.762  std=201.554
+[GA] best=1565.465  mean=1668.103  worst=2136.635  std=117.069
+[GA] best=1507.648  mean=1602.276  worst=1956.552  std=123.767
+[GA] best=1567.073  mean=1689.558  worst=2052.767  std=148.818
+[GA] best=1502.509  mean=1654.652  worst=2050.299  std=179.275
+[GA] best=1518.332  mean=1700.425  worst=2115.589  std=183.407
+[GA] best=1542.206  mean=1700.845  worst=2082.653  std=173.068
+[GA] best=1500.624  mean=1702.004  worst=2154.000  std=191.565
+
+gen700
+[GA] best=1503.533  mean=1644.084  worst=2148.398  std=182.153
+[GA] best=1451.035  mean=1575.289  worst=2018.541  std=153.560
+[GA] best=1395.969  mean=1552.675  worst=1980.384  std=178.550
+[GA] best=1458.829  mean=1599.902  worst=1971.587  std=136.171
+[GA] best=1486.646  mean=1614.948  worst=2069.972  std=149.039
+[GA] best=1501.649  mean=1628.087  worst=2115.010  std=156.662
+[GA] best=1483.415  mean=1611.532  worst=2113.319  std=166.580
+[GA] best=1451.133  mean=1615.273  worst=2088.204  std=182.164
+[GA] best=1437.453  mean=1545.791  worst=2027.999  std=131.497
+
+
+gen1000
+[GA] best=1585.303  mean=1715.017  worst=2123.547  std=163.321
+[GA] best=1511.631  mean=1637.851  worst=1985.770  std=156.278
+[GA] best=1498.084  mean=1626.006  worst=2017.607  std=163.798
+[GA] best=1459.961  mean=1558.014  worst=2065.862  std=125.196
+[GA] best=1435.980  mean=1566.930  worst=2089.300  std=152.307
+[GA] best=1537.627  mean=1662.631  worst=2059.066  std=144.958
+[GA] best=1505.236  mean=1654.010  worst=2042.606  std=173.105
+[GA] best=1533.474  mean=1654.916  worst=2144.972  std=134.821
+[GA] best=1527.743  mean=1655.261  worst=2073.823  std=146.360
+[GA] best=1538.094  mean=1689.280  worst=2118.616  std=170.121
+
+
+SA porównanie -------------------------------------
+t=3k
+a=0.99
+
+t1000
+[SA] best=1459.140950  mean=1480.988011  worst=2587.114705  std=61.214883
+[SA] best=1456.570146  mean=1479.140588  worst=2605.677256  std=81.344156
+[SA] best=1490.237252  mean=1542.079078  worst=2654.245509  std=79.383660
+[SA] best=1473.724270  mean=1487.468091  worst=2637.957192  std=69.582427
+[SA] best=1438.636210  mean=1480.188104  worst=2562.417778  std=75.503716
+[SA] best=1502.720231  mean=1524.367601  worst=2534.298176  std=62.372796
+[SA] best=1434.375599  mean=1475.892094  worst=2489.708702  std=76.576545
+[SA] best=1408.330342  mean=1434.763532  worst=2605.863912  std=81.373317
+[SA] best=1464.686538  mean=1491.731624  worst=2598.613220  std=58.384229
+[SA] best=1436.725276  mean=1453.696870  worst=2575.756383  std=64.705827
+
+t3000
+[SA] best=1475.453181  mean=1496.415051  worst=2563.542727  std=64.911316
+[SA] best=1389.172184  mean=1434.681582  worst=2639.823894  std=80.254941
+[SA] best=1439.332964  mean=1491.781073  worst=2646.655925  std=78.580693
+[SA] best=1495.158881  mean=1519.394077  worst=2614.849401  std=68.303117
+[SA] best=1523.994127  mean=1544.185519  worst=2774.084297  std=60.853619
+[SA] best=1470.437585  mean=1495.201577  worst=2596.825017  std=80.086059
+[SA] best=1409.893264  mean=1436.106471  worst=2656.176640  std=90.607484
+[SA] best=1411.669283  mean=1439.481556  worst=2643.627539  std=77.449545
+[SA] best=1516.841639  mean=1534.470246  worst=2638.929955  std=60.547648
+[SA] best=1477.707280  mean=1512.107943  worst=2620.734763  std=72.877549
+
+t5000
+[SA] best=1478.796599  mean=1521.707026  worst=2598.593448  std=82.892714
+[SA] best=1462.439071  mean=1499.129588  worst=2547.112420  std=79.629769
+[SA] best=1443.476221  mean=1496.481007  worst=2599.426012  std=77.884772
+[SA] best=1508.386180  mean=1523.668781  worst=2699.092389  std=63.811383
+[SA] best=1454.910928  mean=1481.032685  worst=2660.715220  std=77.946266
+[SA] best=1426.571269  mean=1453.563067  worst=2628.064022  std=76.037561
+[SA] best=1439.996183  mean=1483.577326  worst=2588.532540  std=72.440765
+[SA] best=1495.629138  mean=1530.171191  worst=2695.029315  std=81.270026
+[SA] best=1472.440126  mean=1485.709024  worst=2635.999058  std=65.296474
+[SA] best=1489.393059  mean=1520.390128  worst=2647.424102  std=69.436728
+
+t7000
+[SA] best=1490.219445  mean=1519.738243  worst=2623.808825  std=68.028469
+[SA] best=1470.276425  mean=1506.971979  worst=2581.175676  std=76.493150
+[SA] best=1452.645822  mean=1519.546024  worst=2642.633205  std=83.160541
+[SA] best=1432.398375  mean=1466.943373  worst=2670.703813  std=88.692696
+[SA] best=1498.164033  mean=1520.949507  worst=2793.581431  std=67.225399
+[SA] best=1404.316262  mean=1426.967027  worst=2644.647780  std=77.947995
+[SA] best=1416.702151  mean=1479.884822  worst=2557.027802  std=83.843811
+[SA] best=1501.935241  mean=1529.483312  worst=2671.313968  std=69.407986
+[SA] best=1442.897698  mean=1477.167825  worst=2619.103517  std=92.102914
+[SA] best=1470.846578  mean=1497.227006  worst=2643.352511  std=70.670445
+
+t50000
+[SA] best=1420.082124  mean=1500.009661  worst=2673.013561  std=95.744474
+[SA] best=1436.659721  mean=1480.482748  worst=2628.458275  std=105.061590
+[SA] best=1477.893797  mean=1520.125899  worst=2737.792405  std=70.546246
+[SA] best=1425.539586  mean=1458.572443  worst=2589.687957  std=87.573104
+[SA] best=1417.930240  mean=1455.913240  worst=2643.488427  std=94.078291
+[SA] best=1504.830742  mean=1520.859279  worst=2613.502106  std=72.377605
+[SA] best=1419.937750  mean=1490.983640  worst=2659.997616  std=97.434770
+[SA] best=1420.365092  mean=1437.474137  worst=2663.627690  std=75.538527
+[SA] best=1488.293011  mean=1506.128666  worst=2617.841566  std=75.709767
+[SA] best=1503.868833  mean=1541.107550  worst=2671.634593  std=80.375958
+
+a096
+[SA] best=1431.054543  mean=1512.422562  worst=2574.168358  std=63.124740
+[SA] best=1483.119202  mean=1510.209725  worst=2664.965884  std=53.541120
+[SA] best=1445.564546  mean=1469.627090  worst=2648.629504  std=50.127942
+[SA] best=1453.504982  mean=1472.013988  worst=2559.883191  std=57.489500
+[SA] best=1478.193371  mean=1501.979937  worst=2622.212883  std=51.240045
+[SA] best=1520.565780  mean=1533.988719  worst=2520.440302  std=44.475489
+[SA] best=1440.304628  mean=1467.939912  worst=2693.486052  std=50.444041
+[SA] best=1514.292191  mean=1579.631334  worst=2603.688218  std=52.067146
+[SA] best=1419.589471  mean=1466.491179  worst=2536.393402  std=81.318451
+[SA] best=1489.605721  mean=1506.014688  worst=2702.441719  std=60.610801
+
+a097
+[SA] best=1495.624571  mean=1529.104017  worst=2576.433569  std=55.778557
+[SA] best=1495.738707  mean=1512.787942  worst=2586.553261  std=60.045942
+[SA] best=1441.630022  mean=1495.791368  worst=2595.190758  std=83.532100
+[SA] best=1480.137714  mean=1502.461540  worst=2589.721907  std=52.851619
+[SA] best=1452.161419  mean=1475.572642  worst=2500.449261  std=67.949801
+[SA] best=1412.499048  mean=1433.459155  worst=2631.497205  std=51.720938
+[SA] best=1450.646172  mean=1485.386819  worst=2662.248652  std=63.813946
+[SA] best=1483.405649  mean=1507.979563  worst=2549.571884  std=56.360100
+[SA] best=1461.526093  mean=1483.449783  worst=2634.135891  std=44.859337
+[SA] best=1476.591046  mean=1526.137239  worst=2528.017000  std=70.300424
+
+a098
+[SA] best=1488.297229  mean=1504.815018  worst=2614.070070  std=57.836222
+[SA] best=1430.551964  mean=1450.258651  worst=2590.338781  std=68.392752
+[SA] best=1440.225922  mean=1464.989409  worst=2558.875728  std=57.648605
+[SA] best=1564.455889  mean=1572.398111  worst=2606.292139  std=49.472687
+[SA] best=1473.790433  mean=1484.740158  worst=2612.682780  std=57.820762
+[SA] best=1434.067244  mean=1544.102454  worst=2585.270065  std=88.086541
+[SA] best=1512.902527  mean=1527.539451  worst=2551.919216  std=49.718088
+[SA] best=1493.598984  mean=1518.221225  worst=2597.796900  std=72.384757
+[SA] best=1438.937630  mean=1466.963034  worst=2610.883695  std=63.862367
+[SA] best=1423.972246  mean=1447.268484  worst=2550.314733  std=66.188834
+
+a099
+[SA] best=1485.746603  mean=1506.535114  worst=2649.555578  std=68.210762
+[SA] best=1439.592161  mean=1482.201671  worst=2679.296371  std=85.663304
+[SA] best=1403.050935  mean=1421.164399  worst=2605.918698  std=76.495558
+[SA] best=1435.611439  mean=1464.418923  worst=2665.308617  std=84.498429
+[SA] best=1429.902244  mean=1477.180087  worst=2596.659365  std=81.162132
+[SA] best=1515.211522  mean=1552.933680  worst=2580.646238  std=65.694737
+[SA] best=1399.538263  mean=1428.012729  worst=2712.993672  std=98.792367
+[SA] best=1488.520350  mean=1516.762836  worst=2588.540892  std=70.078345
+[SA] best=1463.590101  mean=1524.543823  worst=2636.042108  std=89.684462
+[SA] best=1401.710874  mean=1481.849251  worst=2672.394385  std=84.308064
